@@ -2,6 +2,21 @@
 
 Changelog of rimfrost-service-erbjudande-topic.
 
+## 0.2.0 (2026-12-28)
+
+### Features
+
+-  lägg till dep-check workflow för interna beroenden ([49a51](https://github.com/Forsakringskassan/rimfrost-service-erbjudande-topic/commit/49a511f6057935f) Ulf Slunga)  
+
+### Dependency updates
+
+- update forsakringskassan/.github digest to 28e041c ([b5924](https://github.com/Forsakringskassan/rimfrost-service-erbjudande-topic/commit/b59240db9bedb4c) renovate[bot])  
+- update forsakringskassan/.github digest to 1c8b290 ([15a93](https://github.com/Forsakringskassan/rimfrost-service-erbjudande-topic/commit/15a93820ec93015) renovate[bot])  
+## rimfrost-1_3 (2026-11-07)
+
+### Dependency updates
+
+- update forsakringskassan/.github digest to cbc0db8 ([95924](https://github.com/Forsakringskassan/rimfrost-service-erbjudande-topic/commit/9592411ea1a98fe) renovate[bot])  
 ## 0.1.3 (2026-11-01)
 
 ### Bug Fixes
